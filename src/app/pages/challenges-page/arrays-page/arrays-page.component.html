@@ -1,0 +1,82 @@
+<div class="flex flex-col gap-3">
+
+  <div class="flex flex-col">
+    Reto 1.1 Arrays simples (NATIVE)
+    <ul class="ps-3">
+      <li> Crea un array con 5 nombres de personas.</li>
+      <li> Imprime el primero y el último.</li>
+      <li> Agrega un nuevo nombre al final.</li>
+      <li> Quita el primero.</li>
+    </ul>
+    <button class="button" (click)="challengeOneNative()">
+      RUN
+    </button>
+  </div>
+  <div class="flex flex-col">
+    Reto 1.1.2 Arrays simples (Reactive - NGRX)
+    <ul class="ps-3">
+      <li> Crea un array con 5 nombres de personas.</li>
+      <li> Imprime el primero y el último.</li>
+      <li> Agrega un nuevo nombre al final.</li>
+      <li> Quita el primero.</li>
+    </ul>
+    <button class="button" (click)="challengeOneNativeReactive()">
+      RUN
+    </button>
+  </div>
+  <div class="flex flex-col">
+    Reto 1.2 Recorrido y transformación
+    Dado este array:
+    <p>const numbers = [1, 2, 3, 4, 5];</p>
+    <ul class="ps-3">
+      <li>Crea un nuevo array con cada número multiplicado por 2.</li>
+      <li>Filtra los números mayores a 5.</li>
+      <li>Calcula la suma total con reduce.</li>
+    </ul>
+    <button class="button" (click)="challengeTwo()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 1.3 Objetos básicos
+    <p> Define un objeto que represente un auto con estas propiedades:
+      marca, modelo, año, color.</p>
+    <ul class="ps-3">
+      <li>Imprime sus valores</li>
+      <li>Cambia el color</li>
+      <li>Agrega una nueva propiedad kilometraje</li>
+    </ul>
+    <button class="button" (click)="challengeThree()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 1.4 - Array de objetos
+    Dado este array de usuarios:
+    <pre>{{codeSnippet}}</pre>
+
+    <ul class="ps-3">
+      <li>Encuentra al usuario con id = 2.</li>
+      <li>Crea un nuevo array que agregue {{codeAdd}}</li>
+      <li>Crea un nuevo array sin el usuario con id = 1.</li>
+    </ul>
+    <button class="button" (click)="challengeFour()">
+      RUN
+    </button>
+  </div>
+  <div>
+    Reto 1.5 Bonus: combinación de arrays y objetos
+    <p> Tienes dos arrays:</p>
+    <pre>const ids = [1, 2, 3];</pre>
+    <pre>const names = ["A", "B", "C"];</pre>
+    <p>Combínalos para obtener un array de objetos:</p>
+    <pre>{{codeMerge}}</pre>
+<button class="button" (click)="challengeBonus()">
+      RUN
+    </button>
+
+
+  </div>
+</div>

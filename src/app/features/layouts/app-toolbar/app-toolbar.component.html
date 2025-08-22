@@ -1,0 +1,23 @@
+<div class="flex flex-row justify-between p-3 bg-slate-800 text-white border-b">
+  <h1>{{appName}}</h1>
+  <ul class="nav-items">
+    <li [routerLink]="['/home']" routerLinkActive="active">
+      Hola
+    </li>
+    <li [routerLink]="['/challenges/basic']" routerLinkActive="active">
+      Basic
+    </li>
+    <li [routerLink]="['/challenges/arrays']" routerLinkActive="active">
+      Arrays
+    </li>
+    <li [routerLink]="['/challenges/ngrx-arrays-objects']" routerLinkActive="active">
+      Arrays NgRx
+    </li>
+    <li [routerLink]="['/challenges/ngrx-friendly-page']" routerLinkActive="active">
+      NgRx-friendly
+    </li>
+    <li [routerLink]="['/challenges/ngrx-task-manager-page']" routerLinkActive="active">
+      NgRx-task-manager
+    </li>
+  </ul>
+</div>

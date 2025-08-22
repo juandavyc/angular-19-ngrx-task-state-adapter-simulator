@@ -1,3 +1,18 @@
 import { Routes } from '@angular/router';
+import { HomePageComponent } from './pages/home-page/home-page.component';
 
-export const routes: Routes = [];
+
+export const routes: Routes = [
+  {
+    path: 'home',
+    component: HomePageComponent,
+  },
+  {
+    path:'challenges',
+    loadChildren: ()=>import('./pages/challenges-page/challenges.routes'),
+  },
+  {
+    path: '**',
+    redirectTo: 'home',
+  }
+];

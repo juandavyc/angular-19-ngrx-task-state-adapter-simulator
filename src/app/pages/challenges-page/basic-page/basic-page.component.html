@@ -1,0 +1,128 @@
+<div>
+  <h1 class="font-bold m-3">Retos Nivel 0 (Fundamentos) </h1>
+
+
+  <div class="flex flex-col">
+    <div class="flex flex-col gap-3">
+      Reto 0 - Variables
+      <span>Crea dos variables:</span>
+      <ul>
+        <li> Una con tu <b>nombre</b>.</li>
+        <li>Otra con tu <b>edad</b>.</li>
+      </ul>
+      Luego imprime un mensaje que diga:
+      <p class="bg-gray-300">"Hola, soy nombre y tengo edad años."</p>
+      <div class="flex flex-row gap-3">
+        <button class="button" (click)="challengeNumberZero()">
+          Run
+        </button>
+      </div>
+    </div>
+    <div class="flex flex-col gap-3">
+      Reto 1 - Operadores
+      <span>Declara dos números y muestra en consola:</span>
+      <ul>
+        <li>La suma</li>
+        <li>La resta</li>
+        <li>La multiplicación</li>
+        <li>La división</li>
+      </ul>
+      <div class="flex flex-row gap-3">
+
+        <select class="w-full border border-gray-50" #numberOne>
+          @for (item of [0,1,2,3,4,5,6,7,8,9]; track $index) {
+          <option [value]="item">{{item}}</option>
+          }
+        </select>
+        <select class="w-full border border-gray-50" #numberTwo>
+          @for (item of [0,1,2,3,4,5,6,7,8,9]; track $index) {
+          <option [value]="item">{{item}}</option>
+          }
+        </select>
+      </div>
+      <div class="flex flex-row gap-3">
+        <button class="button" (click)="challengeNumberOne(numberOne.value, numberTwo.value)">
+          Run
+        </button>
+      </div>
+    </div>
+    <div class="flex flex-col gap-3">
+      Reto 2 Condicionales
+
+      Escribe una función que reciba un número y devuelva:
+
+      "Es positivo" si es mayor a 0.
+
+      "Es negativo" si es menor a 0.
+
+      "Es cero" si es exactamente 0.
+
+      <div class="flex flex-row gap-3">
+        <input type="number" class="border p-1 w-sm" #numberToEvaluate>
+        <button class="button" (click)="challangeNumberTwo(numberToEvaluate.value)">
+          Run
+        </button>
+      </div>
+    </div>
+    <div class="flex flex-col gap-3">
+      Reto 3 Bucles
+
+      Imprime en consola todos los números del 1 al 10 usando:
+
+      for
+
+      while
+
+      for...of con un array [1,2,3,...,10]
+
+      <div class="flex flex-row gap-3">
+        <button class="button" (click)="challangeNumberThree()">
+          Run
+        </button>
+      </div>
+    </div>
+    <div class="flex flex-col gap-3">
+      Reto Funciones
+
+      Escribe una función saludar(nombre) que devuelva "Hola, NOMBRE".
+      Pruébala con tu propio nombre.
+
+      <div class="flex flex-row gap-3">
+        <input type="text" class="border p-1 w-sm" #yourName>
+        <button class="button" (click)="challangeNumberFour(yourName.value)">
+          Run
+        </button>
+      </div>
+    </div>
+    <div class="flex flex-col gap-3">
+      <p> Escribe una función que reciba dos números y un string con el símbolo ("+" | "-" | "*" | "/") y devuelva el resultado correcto SIN
+        if/switch.
+      </p>
+      <div class="flex flex-row gap-3">
+        <select class="w-full border border-gray-50" #numberOneBonus>
+          @for (item of [0,1,2,3,4,5,6,7,8,9]; track $index) {
+          <option [value]="item">{{item}}</option>
+          }
+        </select>
+        <select class="w-full border border-gray-50" #numberTwoBonus>
+          @for (item of [0,1,2,3,4,5,6,7,8,9]; track $index) {
+          <option [value]="item">{{item}}</option>
+          }
+        </select>
+        <select class="w-full border border-gray-50" #symbolOperator>
+          <option value="+">+</option>
+          <option value="-">-</option>
+          <option value="*">*</option>
+          <option value="/">/</option>
+        </select>
+        <button class="button" (click)="challangeBonus(numberOneBonus.value, numberTwoBonus.value,symbolOperator.value)">
+          Run
+        </button>
+      </div>
+    </div>
+
+
+
+
+  </div>
+</div>

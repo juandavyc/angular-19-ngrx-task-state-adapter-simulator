@@ -1,0 +1,69 @@
+<div class="flex flex-col gap-3">
+
+  <div class="flex flex-col">
+    Challenge 1: Toggle de estado
+    <p>
+      Dado un array de tareas, implementar una función que cambie el completed de una tarea por su id (si está true pasa a false y
+      viceversa).
+    </p>
+    <button class="button" (click)="challengeOne()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Challenge 2: Evitar duplicados
+    <p>
+      Fusiona dos listas de tareas, pero evita duplicados por id.
+      Si una tarea ya existe, debe quedarse la más reciente (la del segundo
+      array).
+    </p>
+    <button class="button" (click)="challengeTwo()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Challenge 3: Contar tareas
+    <p>
+      Crea una función que devuelva un resumen en objeto con la cantidad de completadas y pendientes:
+    </p>
+    <button class="button" (click)="challengeThree()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Challenge 4: Buscar por título
+    <p>
+      Implementa un buscador que, dado un string, devuelva todas las tareas cuyo título contenga esa palabra (case insensitive).
+    </p>
+    <input type="text" class="w-sm border" #title>
+    <button class="button" (click)="challengeFour(title.value)">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Challenge 5: Ordenar por título
+    <p>
+      Crea una función que ordene las tareas alfabéticamente por title, pero sin mutar el array original.
+    </p>
+    <button class="button" (click)="challengeFive()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Bonus (el sabroso)
+    <p>
+      Crea una función paginate(tasks: Task[], page: number, pageSize: number) que devuelva sólo los elementos de la página indicada.
+      Ejemplo: página 2 con tamaño 2 → devuelve los elementos 3 y 4.
+    </p>
+    <input type="number" class="w-sm border" #pagex>
+    <input type="number" class="w-sm border" #sizex>
+    <button class="button" (click)="challengeBonus(pagex.value, sizex.value)">
+      RUN
+    </button>
+  </div>
+</div>

@@ -1,0 +1,74 @@
+<div class="flex flex-col gap-3">
+
+  <div class="flex flex-col">
+    Reto 1 - Actualizar un objeto dentro de un array (inmutable)
+    <p>Tienes esta lista de tasks:</p>
+    <pre>{{codeTask}}</pre>
+    <p>Implementa una función:</p>
+    <pre>updateTaskTitle(tasks: Task[], id: number, newTitle: string): Task[]</pre>
+    <ul class="ps-3 list-disc">
+      <li>Debe mantener todas las tareas.</li>
+      <li>Solo cambia el title de la tarea con ese id.</li>
+      <li>Debe ser inmutable.</li>
+    </ul>
+    <button class="button" (click)="challengeOne()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 2 - Eliminar un objeto por id
+    <p>Implementa:</p>
+    <pre>deleteTaskById(tasks: Task[], id: number): Task[]</pre>
+    <ul class="ps-3 list-disc">
+      <li>Devuelve una nueva lista sin la tarea cuyo id coincida.</li>
+    </ul>
+    <button class="button" (click)="challengeTwo()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 3 - Merge de listas
+    <p>Tienes dos listas (simulando que llegaron datos de otra API):</p>
+    <pre>{{codeTask}}</pre>
+    <pre>{{codeTaskB}}</pre>
+    <pre>mergeTasks(tasksA: Task[], tasksB: Task[]): Task[]</pre>
+    <ul class="ps-3 list-disc">
+      <li>Une ambas listas.</li>
+      <li>Si un id se repite, debe quedar el de tasksB (como si fueran datos más recientes).</li>
+    </ul>
+    <button class="button" (click)="challengeThree()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 4 - Agrupar por propiedad
+    <p>Supongamos que tienes:</p>
+    <pre>{{codeTaskC}}</pre>
+    <p>Haz una función:</p>
+    <pre>groupByCompleted(tasks: Task[]): completed: Task[], pending: Task[]</pre>
+    <ul class="ps-3 list-disc">
+      <li>Devuelve un objeto con dos arrays:</li>
+      <li>completed → las terminadas.</li>
+      <li>pending → las no terminadas.</li>
+    </ul>
+    <button class="button" (click)="challengeFour()">
+      RUN
+    </button>
+  </div>
+   <div class="flex flex-col">
+    Reto 5 - Normalizar el state (modo NgRx Pro)
+    <p>En NgRx muchas veces se guarda el state como un objeto en vez de array para acceso más rápido:</p>
+    <pre>{{codeTaskD1}}</pre>
+    <p>A:</p>
+    <pre>{{codeTaskD2}}</pre>
+    <p>Haz: </p>
+    <pre>normalizeTasks(tasks: Task[]): Record number, Task</pre>
+    <button class="button" (click)="challengeFive()">
+      RUN
+    </button>
+  </div>
+
+</div>

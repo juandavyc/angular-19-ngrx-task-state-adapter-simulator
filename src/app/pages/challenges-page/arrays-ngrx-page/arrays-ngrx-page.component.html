@@ -1,0 +1,79 @@
+<div class="flex flex-col gap-3">
+
+  <div class="flex flex-col">
+    Reto 1 - Arrow functions y callbacks
+    <p>Tienes este arreglo de números:</p>
+    <pre>const numbers: number[] = [1, 2, 3, 4, 5];</pre>
+    <ul class="ps-3">
+      <li>Crea una función double que reciba un número y devuelva el doble.</li>
+      <li>Luego, pásala como callback a .map() para obtener un nuevo array con todos los números al doble.</li>
+    </ul>
+    <button class="button" (click)="challengeOne()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 2 - Funciones como filtros
+    <p>Dado este array de strings:</p>
+    <pre>const words: string[] = ["Angular", "React", "Vue", "Svelte"];</pre>
+    <ul class="ps-3">
+      <li>Define una función startsWithA(word: string) que devuelva true si la palabra empieza con "A".</li>
+      <li>Úsala con .filter() para obtener solo las palabras que cumplan la condición.</li>
+    </ul>
+    <button class="button" (click)="challengeTwo()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 3 - Reduce con funciones externas
+    <p>Dado este array de strings:</p>
+    <pre>const expenses: number[] = [1200, 3400, 2000, 500];</pre>
+    <ul class="ps-3">
+      <li>Define una función sum(a: number, b: number) que retorne a + b.</li>
+      <li>Úsala con .reduce() para obtener el gasto total.</li>
+    </ul>
+    <button class="button" (click)="challengeThree()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Reto 4 - Inmutabilidad con objetos anidados
+    <p>Tienes este objeto:</p>
+    <pre>{{codePerson}}</pre>
+    <ul class="ps-3">
+      <li>Define una función sum(a: number, b: number) que retorne a + b.</li>
+      <li>Úsala con .reduce() para obtener el gasto total.</li>
+    </ul>
+    <button class="button" (click)="challengeFour()">
+      RUN
+    </button>
+  </div>
+
+  <div class="flex flex-col">
+    Bonus - Mini gestor de tareas (array de objetos)
+    <p>Tienes esta lista inicial de tareas:</p>
+    <pre>{{codeInterface}}</pre>
+    <pre>{{codeTask}}</pre>
+    <ul class="ps-3 list-disc">
+      <li>Crea una función getCompleted(tasks) que devuelva solo las tareas completadas.</li>
+      <li>Crea una función toggleTask(tasks, id) que no mute el array original, sino que devuelva uno nuevo con la tarea del id cambiado
+        (completed → !completed).</li>
+      <li>Crea una función addTask(tasks, newTitle) que agregue una nueva tarea con un id autoincremental.</li>
+    </ul>
+    <p>Este ejercicio junta:</p>
+    <ul class="ps-3 list-disc">
+      <li>filter</li>
+      <li>map</li>
+      <li>inmutabilidad con ... spread</li>
+      <li>funciones reutilizables</li>
+    </ul>
+    <button class="button" (click)="challengesBonus()">
+      RUN
+    </button>
+  </div>
+
+
+</div>
